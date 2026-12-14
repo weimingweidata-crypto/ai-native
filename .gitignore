@@ -3,3 +3,14 @@
 .vscode/
 *.log
 .uploads/
+
+# 本地配置与密钥（勿提交真实凭据）
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.p12
+*_secret.*
+config.local.*
+application-local.*
